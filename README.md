@@ -16,8 +16,8 @@ layers do not reach across each other:
   `CustomerService` and `ReservationService`. Both are singletons.
 - **api** – the resource classes that act as the API between the UI and
   the services: `HotelResource` (customers) and `AdminResource` (staff).
-- **ui** – the command line menus: `MainMenu` and `AdminMenu`, started
-  from `HotelApplication`.
+- **menus** – the command line interface: `MainMenu` and `AdminMenu`,
+  started from `HotelApplication`.
 
 ## Features
 
